@@ -1,0 +1,19 @@
+[discord]
+token = "DISCORD_BOT_TOKEN"
+userid = "NUMERIC_DISCORD_USERID"
+
+[ping]
+attempts = 3  # how many packets to send
+threshold = 2 # how many packets can fail before an alert is triggered
+interval = 1  # seconds between attempts
+timeout = 5   # timeout in seconds, regardless of number of attempts
+
+[hosts.fridge]
+name = "refrigerator"
+ip = "192.168.4.127"
+interval = 60
+
+[hosts.dishwasher]
+name = "dishwasher"
+ip = "192.168.4.75"
+interval = 90
