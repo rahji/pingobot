@@ -1,6 +1,15 @@
-# pingo discord bot
+# Pingobot
 
-## Running pingo
+Pingobot pings a list of machines on a schedule and sends a Discord DM when a machine is unreachable.
+
+## Why?
+
+I made this because I installed a circuit for my refrigerator and there was an issue with the GFCI outlet that would
+cause my refrigerator to lose power sometimes. I thought about making an electronic device that would plug into the
+outlet and sound an alarm when the power went out. Then I realized that the fridge is on the Wi-Fi network and that
+pinging it would tell me if it's on or not.  There are surely other uses for other people, so here it is.
+
+## Running Pingobot
 
 You'll need to specify the bot's token (see below) as well as your numeric Discord user ID. To find the user ID,
 open the Discord app and go to User Settings, Advanced (under App Settings), and turn on Developer Mode. After that,
@@ -9,14 +18,15 @@ https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User
 
 ## Installation
 
-Download the linux binary from the Releases page and put it in your PATH. Then run the following command to allow the
-program to send/receive raw ICMP packets (pinging):
+Download the appropriate binary from the Releases page and put it in your PATH. Pingobot has only been tested on Linux.
+
+You'll need to run the following command to allow the program to send/receive raw ICMP packets (pinging):
 
 ```bash
   sudo setcap cap_net_raw=+ep /PATH/TO/PINGO
 ```
 
-Or, if you have Go installed, clone this repo and un `make build`
+Or, if you have Go installed, clone this repo and run `make build`
 
 ## Config File
 
