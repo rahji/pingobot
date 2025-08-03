@@ -1,4 +1,4 @@
-# Pingobot
+# 🔛 Pingobot
 
 Pingobot pings a list of machines on a schedule and sends a Discord DM when a machine is unreachable.
 
